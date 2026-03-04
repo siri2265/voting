@@ -1,0 +1,9 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2>Results</h2>
+
+{% for c in candidates %}
+<p>{{c[1]}} — {{c[2]}} votes</p>
+{% endfor %}
+
+<a href="/logout">Logout</a>
